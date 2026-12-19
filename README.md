@@ -152,13 +152,9 @@ Document-QA-RAG-Capstone/
 ├── 📓 RAG_Capstone_A8.ipynb
 │
 ├── 📂 docs/
-│   ├── document1.txt
-│   ├── document2.txt
-│   └── document3.txt
-│
-├── 📊 experiments_log.csv
-│
-├── 📄 make_summary_pdf.py
+│   ├── events_and_facilities.txt
+│   ├── membership_handbook.txt
+│   └── borrowing_policy.txt
 │
 └── 📖 README.md
 ```
